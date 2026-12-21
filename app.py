@@ -49,13 +49,13 @@ TEXT = {
     "1c_views": "{views} views",
     "1c_noguest": "No guest",
     "1c_aria": "Bar chart: views of every episode, oldest on the left",
-    "1d": "Hover over the waveform to see each episode of the podcast in question.",
+    "1d": "Hover over the waveform to see each episode of the podcast “unscripted by Ben Berndt” from 2022 until today.",
 
     # ── BLOCK 2 · Teaser ──
     "2": "The German talk podcast “unscripted by Ben Berndt” claims to be the “Switzerland of "
          "podcasting”: neutral and committed to freedom of speech for everyone. Critics, however, accuse "
-         "it of leaning right. This data-driven investigation puts those claims to test by examining the "
-         "podcast's guests and themes, and finds cues why it might feature right-wing voices prominently.",
+         "it of leaning right. This data-driven investigation puts those claims to the test by examining the "
+         "podcast's guests and themes, and finds cues as to why it might feature right-wing voices prominently.",
 
     # ── BLOCK 3 · Byline ──
     "3": "By Laura Lugmair, 21 December 2026",
@@ -63,18 +63,18 @@ TEXT = {
     # ── BLOCK 4 · Introduction  ──
     "4": [
         "The first ever guest in Ben Berndt's podcast [was a professional MMA "
-        "fighter.](https://www.youtube.com/watch?v=r8yN6M7D--0&t=13s) Two hours long they talk about "
-        "overcoming setbacks and finding strength in God. The episode attracts roughly 120.000 views. "
+        "fighter.](https://www.youtube.com/watch?v=r8yN6M7D--0&t=13s) They talk for almost two hours about "
+        "overcoming setbacks and finding strength in God. The episode attracts roughly 120 000 views. "
         "Now, four years later [Björn Höcke takes a seat in the podcast "
-        "studio.](https://www.youtube.com/watch?v=VO3QuFZ5rFg&t=1s) He is a  "
-        "[right-extremist](https://de.wikipedia.org/wiki/Bj%C3%B6rn_H%C3%B6cke) AfD politician, [who may "
+        "studio.](https://www.youtube.com/watch?v=VO3QuFZ5rFg&t=1s) He is a "
+        "[right-wing extremist](https://de.wikipedia.org/wiki/Bj%C3%B6rn_H%C3%B6cke) AfD politician, [who may "
         "legitimately be called a "
         "fascist](https://www.zeit.de/politik/deutschland/2019-09/afd-bjoern-hoecke-faschist-verwaltungsgericht-meinigen). "
         "Again, several hours of talk. With almost seven million views the episode makes the podcast "
         "known across the country. In 2026 it is a regular [in the German podcast "
         "charts.](https://podcastcharts.byspotify.com/de/top-podcasts)",
         "Not all the attention is positive: [politicians and journalists "
-        "criticize](https://www.deutschlandfunk.de/gipfelpunkt-der-entpolitisierung-von-rechtsextremismus-debatte-ueber-vierstuendiges-podcast-gespraec-102.html) "
+        "argue](https://www.deutschlandfunk.de/gipfelpunkt-der-entpolitisierung-von-rechtsextremismus-debatte-ueber-vierstuendiges-podcast-gespraec-102.html) "
         "that giving such a large platform to a far-right persona with no contextualization normalizes "
         "extremist views. Ben Berndt sees no problem. Contextualization is not what his podcast would be "
         "about.",
@@ -86,14 +86,14 @@ TEXT = {
 
     # ── BLOCK 6 · Text block ──
     "6": [
-        "Each episode another guest takes a seat in front of Berndt's microphone. Berndt [wants to be "
+        "In each episode another guest takes a seat in front of Berndt's microphone. Berndt [wants to be "
         "a friendly "
         "host](https://www.zeit.de/news/2026-07/06/ein-deutsches-medienphaenomen-podcaster-ben-berndt), "
-        "and by own definition not a journalist. In his conversations he aims to “understand the human "
+        "and by his definition not a journalist. In his conversations he aims to “understand the human "
         "behind his guests” and learn from them, regardless of political views. Episodes last almost "
         "three hours on average. Berndt has one promise to everyone: no cuts, nothing edited out.",
-        "As the podcast grows, so does the criticism. More and more criticize that the podcast would "
-        "offer a big unfiltered stage to political stances, with a tendency for ones further right. Is "
+        "As the podcast grows, so does the criticism. More and more critical voices say that the podcast would "
+        "offer a big unfiltered stage to political stances, with a tendency towards positions further right. Is "
         "that so?",
     ],
 
@@ -102,7 +102,7 @@ TEXT = {
 
     # ── BLOCK 8 · Text block ──
     "8": [
-        "Let’s first take a look at what the podcast is about. In the beginning questions such as how to "
+        "Let's first take a look at what the podcast is about. In the beginning, questions such as how to "
         "be successful in life, how to build a business or master psychological challenges dominate. Then "
         "there is a shift. From 2025 onwards episodes are more often about political topics. The "
         "conversations revolve around the role of media, party politics or the state of democracy and "
@@ -110,23 +110,23 @@ TEXT = {
     ],
 
     # ── BLOCK 9 · CHART 1 · topic shift over time ──
-    "9a": "From lifestyle to political",  # chart title
-    "9b": "This graph shows the share of episodes by main topic in percentage of all episodes for each year. For "
+    "9a": "How topics shifted from lifestyle to politics, by years",  # chart title
+    "9b": "This graph shows the share of episodes by main topic as a percentage of all episodes for each year. For "
           "each episode a main topic was identified using a set list of 15 "
           "topics based on transcripts.",  # scale line
     "9c_other": "Other topics",             # legend entry for the grey lines
     "9c_unit": "% of episodes",             # small label above the y-axis
     "9c_tip": "{count} of {total} episodes",  # second line in the hover box
     "9c_aria": "Line chart: share of episodes by main topic per year, 2022 to 2026",
-    "9d": "Source: own collection of public YouTube data of 339 videos (08.05.2022-14.12.2026). Method: "
-          "each episode was assigned one main topic out of a manually set list of 15 topics (based on transcripts) by an OpenAI language model; "
-          "A random sample was manually re-checked. Number of episodes included in the graph is n=335 (2022: 22, "
-          "2023: 45, 2024: 65, 2025: 100, 2026: 103). 4 episodes do not have an assigned main topic.",  # caption
+    "9d": "Source: own collection of public YouTube data of 339 podcast episodes (08.05.2022-16.12.2026). Method: "
+          "each episode was assigned one main topic out of a manually set list of 15 topics (based on transcripts) by the OpenAI model GPT-6-Luna. "
+          "A random sample was manually re-checked. The number of episodes included in the graph is n=335 (2022: 22, "
+          "2023: 45, 2024: 65, 2025: 100, 2026: 103). Four episodes are excluded from the analysis as no transcript was available.",  # caption
 
     # ── BLOCK 10 · Text block ──
     "10": [
         "The shift in themes does not prove political bias. However, it indicates a clear change in the "
-        "agenda. And for that, the guests matter too.",
+        "agenda. Here, the guests matter too.",
     ],
 
     # ── BLOCK 11 · subheading ──
@@ -139,61 +139,61 @@ TEXT = {
         "they can do so. So, who is taking a seat in the podcast studio?",
         "For the first time, this investigation has collected and compiled the names of all guests that "
         "have appeared on the podcast. This interactive tool makes it possible to explore who has been "
-        "on the show. Until today 310 guests took a seat in front of the mic. 27 guests made multiple "
-        "appearances. Noteworthy on that end: Only about one in five of all guests is a woman.",
+        "on the show. To date, 310 guests have taken a seat in front of the mic. 27 guests made multiple "
+        "appearances. Noteworthy in this regard: Only about one in five of all guests is a woman.",
     ],
 
     # ── BLOCK 13 · CHART 2 · every guest as an icon ──
     "13a": "Browse all of Ben Berndt's podcast guests from 2022 until today",
     "13b": "Each circle is one guest. Hover to see name and episode date. Scroll right to see more. Click "
-           "on the name to open a Google Search, click on date to access the episode.",
+           "on the name to open a Google Search, click on the date to access the episode.",
     "13c_male": "Male",
     "13c_female": "Female",
     "13c_unidentified": "Gender not classified",
     "13c_prev": "Scroll left",
     "13c_next": "Scroll right",
-    "13d": "Source: own collection of public YouTube data of 339 videos (08.05.2022-14.12.2026). Method: "
-           "names extracted from YouTube title and description executed by [local language "
-           "model](https://ollama.com/); gender assumed only based on the first name [through "
-           "genderize.io](https://genderize.io/); A random sample was manually re-checked. Number of unique guests included in the graph is n=310 "
-           "within a total of 334 episodes. 5 episodes are with no guest.",
+    "13d": "Source: own collection of public YouTube data of 339 podcast episodes (08.05.2022-16.12.2026). Method: "
+           "names extracted from YouTube title and description using a [local language "
+           "model](https://ollama.com/); gender assumed based on the first name only [through "
+           "genderize.io](https://genderize.io/). A random sample was manually re-checked. The number of unique guests included in the graph is n=310 "
+           "within a total of 334 episodes. Five episodes have no guest.",
 
     # ── BLOCK 14 · subheading ──
     "14": "Welcome to politicians",
 
     # ── BLOCK 15 · Text block ──
     "15": [
-        "Determining political leaning for guests is difficult. However, in case of politicians who "
-        "belong to a party, it is possible. 16 politicians affiliated with a German political party have "
+        "Determining political leaning for guests is difficult. However, in the case of politicians who "
+        "belong to a party, it is possible. Sixteen politicians affiliated with a German political party have "
         "appeared on the show, an analysis of the guest list shows. Similar to the shift in topics, "
-        "politicians only started to come in 2025.",
-        "Across all German politician episodes parties from the center-right to far-right are represented more "
-        "often than left-wing ones. The podcast also offers voice to smaller parties: [FDP and BSW no "
-        "longer have "
+        "politicians only started to appear in 2025.",
+        "Across all German politician episodes, parties from the center-right to far-right are represented more "
+        "often than left-wing ones. The podcast also offers a voice to smaller parties: [FDP and BSW have "
+        "had no "
         "seats](https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/bund-99.html) in the "
-        "German parliament since the last elections in February 2025 but still make up for a considerable "
-        "share in the podcast. Sahra Wagenknecht even visited twice, the only politician to do so.",
+        "German parliament since the last national elections in February 2025 but still make up a considerable "
+        "share in the podcast. Sahra Wagenknecht from BSW even visited twice, the only politician to do so.",
     ],
 
     # ── BLOCK 16 · CHART 3 · politicians as guests, animated timeline ──
     "16a": "Episodes with German politicians sorted by publication date",
     "16b": "The first party politician in the podcast came on in January 2025. Since then, 17 episodes with "
-           "German politicians have been uploaded.  The [center-right "
+           "German politicians have been uploaded. The [center-right "
            "FDP](https://en.wikipedia.org/wiki/Free_Democratic_Party) and the [far-right "
-           "AfD](https://en.wikipedia.org/wiki/Alternative_for_Germany) make up for many of them. Hover over the circle and click "
-           "to access the episodes.",
+           "AfD](https://en.wikipedia.org/wiki/Alternative_for_Germany) make up many of them. Hover over a circle and click "
+           "to open the episode.",
     "16c_counter": "German politician episodes",
     "16c_empty": "{n} episodes, no German politician as a guest",
     "16c_replay": "Replay",
     "16c_aria": "Timeline of episodes with a politician as guest",
-    "16d": "Source: own collection of public YouTube data of 339 videos (08.05.2022-14.12.2026). Method: "
-           "political party classified by names crossed with the "
-           "[Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page) database. The sample was manually "
+    "16d": "Source: own collection of public YouTube data of 339 podcast episodes (08.05.2022-16.12.2026). Method: "
+           "political party classified by names matched against the "
+           "[Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page) database. The full sample was manually "
            "re-checked. Second guests (n=9) are not included in the classification.",
 
     # ── BLOCK 17 · Text block ──
     "17": [
-        "One important limitation to the guest data: it only shows who ends up in the podcast studio. People "
+        "One important limitation of the guest data: it only shows who ends up in the podcast studio. People "
         "who were invited but declined do not show in the data. A request to Berndt asking for a full "
         "list of invitees remained unanswered.",
     ],
@@ -208,15 +208,15 @@ TEXT = {
         "The most watched one is with AfD regional lead candidate [and now state "
         "premier](https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt) "
         "Ulrich Siegmund, right before elections in Saxony-Anhalt. It hits more than 10.5 million views. "
-        "AfD also stands out when it comes to likes. Since 2025 the four episodes with AfD-politicians "
-        "typically got about 36 likes per 1.000 views, compared to 23 for episodes with no German "
+        "AfD also stands out when it comes to likes. Since 2025 the four episodes with AfD politicians "
+        "typically got about 36 likes per 1000 views, compared to 23 for episodes with no German "
         "politician.",
     ],
 
     # ── BLOCK 20 · CHART 4 · the top 5 comparison ──
     "20a": "AfD politicians are good for the numbers",
-    "20b": "Toggle to see the top five episodes for views, likes and comments compared for German "
-           "politicians vs. other guests.",
+    "20b": "Toggle to see the top five for views, likes and comments of episodes with German "
+           "politicians vs. all episodes with other guests.",
     "20c_views": "Views",                        # button + unit
     "20c_likes": "Likes",
     "20c_comments": "Comments",
@@ -224,26 +224,26 @@ TEXT = {
     "20c_others": "All other episodes",          # title of the right panel
     "20c_together": "Top 5 together",            # small label under the sum in each panel
     "20c_noguest": "No guest",                   # name shown for an episode without a guest
-    "20d": "Source: own collection of public YouTube data of 339 videos (08.05.2022-14.12.2026). Method: "
+    "20d": "Source: own collection of public YouTube data of 339 podcast episodes (08.05.2022-16.12.2026). Method: "
            "comparison of episodes with identified German politicians (n=17) against all other episodes "
            "(n=322) by total numbers of views, likes and comments.",
 
     # ── BLOCK 21 · Text block ──
     "21": [
-        "Podcast host Ben Berndt is driven by numbers, [“SPIEGEL” journalists say about "
-        "Berndt](https://www.spiegel.de/politik/deutschland/ben-berndt-und-sein-podcast-ungescriptet-ob-das-alles-stimmt-steht-auf-einem-anderen-blatt-a-be50afde-179c-4244-ac1b-b6378053361c) "
-        "after meeting him for an interview. What matters most to him would be to keep the podcast growing. "
-        "Berndts dream is hosting the best known German-speaking podcast all over Europe. The numbers "
-        "suggest: (AfD-)guests and talking about politics might be a way to go.",
+        "Podcast host Ben Berndt is driven by numbers, [“SPIEGEL” journalists say"
+        "](https://www.spiegel.de/politik/deutschland/ben-berndt-und-sein-podcast-ungescriptet-ob-das-alles-stimmt-steht-auf-einem-anderen-blatt-a-be50afde-179c-4244-ac1b-b6378053361c) "
+        "after meeting him for an interview. What matters most to him is to keep the podcast growing, they report. "
+        "Berndt's dream is hosting the best-known German-speaking podcast all over Europe. The numbers "
+        "suggest: (AfD) guests and talking about politics might be a way to go.",
     ],
 
     # ── BLOCK 22 · Closing divider ──
 
     # ── BLOCK 23 · Transparency note ──
     "23a": "Transparency note:",
-    "23b": "All data and numbers used in this article were collected up to the editorial deadline of 14 "
-           "December 2026. Raw data including the guest list is available on [Github](https://github.com/lugmoarin/ben-uncoded). For further "
-           "questions about the methodology used in this piece, [please contact "
+    "23b": "All data and numbers used in this article were collected up to the editorial deadline of 16 "
+           "December 2026. The data including the guest list is available on [GitHub](https://github.com/lugmoarin/ben-uncoded). Transcripts are available upon request. For further "
+           "questions about the data and methodology used in this piece, [please contact "
            "me](mailto:laura.lugmair@student.uva.nl).",
 }
 
