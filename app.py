@@ -155,7 +155,7 @@ TEXT = {
     "13d": "Source: own collection of public YouTube data of 339 podcast episodes (08.05.2022-16.12.2026). Method: "
            "names extracted from YouTube title and description using a [local language "
            "model](https://ollama.com/); gender assumed based on the first name only [through "
-           "genderize.io](https://genderize.io/). A random sample was manually re-checked. The number of unique guests included in the graph is n=310 "
+           "genderize.io](https://genderize.io/). The names were was manually re-checked. The number of unique guests included in the graph is n=310 "
            "within a total of 334 episodes. Five episodes have no guest.",
 
     # ── BLOCK 14 · subheading ──
@@ -234,7 +234,7 @@ TEXT = {
         "](https://www.spiegel.de/politik/deutschland/ben-berndt-und-sein-podcast-ungescriptet-ob-das-alles-stimmt-steht-auf-einem-anderen-blatt-a-be50afde-179c-4244-ac1b-b6378053361c) "
         "after meeting him for an interview. What matters most to him is to keep the podcast growing, they report. "
         "Berndt's dream is hosting the best-known German-speaking podcast all over Europe. The numbers "
-        "suggest: (AfD) guests and talking about politics might be a way to go.",
+        "suggest: AfD guests and talking about politics might be a way to go.",
     ],
 
     # ── BLOCK 22 · Closing divider ──
