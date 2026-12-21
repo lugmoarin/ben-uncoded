@@ -1,5 +1,5 @@
 # AI-generated code by Claude Sonnet 5.5 - reviewed by Laura
-# Dataset gathered, processed and analysis prepared in previous steps in R.  
+# Dataset was gathered, processed and analysis for visualizations prepared in previous steps in R.  
 
 """
 data_prep.py
